@@ -1,0 +1,311 @@
+# ============================================================================
+# NL2SQL-Agent .gitignore
+# 
+# Python + FastAPI + LangGraph Text-to-SQL 项目通用忽略规则
+# ============================================================================
+
+# ============================================================================
+# Python 相关
+# ============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# ============================================================================
+# IDE 和编辑器
+# ============================================================================
+
+# PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# IntelliJ IDEA
+*.iws
+*.ipr
+
+# Eclipse
+.pydevproject
+.project
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Mac OS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ============================================================================
+# 项目特定文件
+# ============================================================================
+
+# 日志文件
+logs/
+*.log
+
+# 临时文件和缓存
+temp/
+tmp/
+*.tmp
+.cache/
+
+# 数据库文件（如果使用本地 SQLite）
+*.db
+*.sqlite
+*.sqlite3
+
+# 环境配置文件（包含敏感信息）
+.env
+.env.local
+.env.production
+*.env.backup
+
+# uv 包管理器锁定文件
+uv.lock
+
+# 测试数据和样本
+test_data/
+samples/
+
+# 导出的 SQL 文件
+*.sql
+
+# 数据备份
+backups/
+backup/
+
+# ============================================================================
+# Docker 和容器
+# ============================================================================
+
+# Docker
+docker-compose.override.yml
+Dockerfile.dev
+
+# Kubernetes
+*.yaml.swp
+
+# ============================================================================
+# CI/CD
+# ============================================================================
+
+# GitHub Actions
+.github/workflows/build.yml
+
+# GitLab CI
+.gitlab-ci.yml
+
+# ============================================================================
+# 文档生成
+# ============================================================================
+
+# MkDocs
+site/
+
+# Sphinx
+_build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ============================================================================
+# 其他
+# ============================================================================
+
+# Node modules (如果有前端)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Redis dump
+dump.rdb
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Secrets
+secrets/
+keys/
+*.pem
+*.key
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+.temp/
